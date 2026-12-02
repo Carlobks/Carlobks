@@ -1,31 +1,28 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:cba6f7,100:89b4fa&text=Carlos%20Matos&fontColor=1e1e2e&fontSize=48&fontAlignY=36&desc=Desenvolvedor%20%C2%B7%20Automa%C3%A7%C3%A3o%20%C2%B7%20Dados&descAlignY=58&descSize=16" width="100%" alt="Carlos Matos — Desenvolvedor">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:cba6f7,100:89b4fa&text=Carlos%20Matos&fontColor=1e1e2e&fontSize=48&fontAlignY=36&desc=Desenvolvedor&descAlignY=58&descSize=16" width="100%" alt="Carlos Matos, desenvolvedor">
 
 <a href="https://github.com/Carlobks">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3200&pause=900&color=CBA6F7&center=true&vCenter=true&width=520&lines=Automatizo+o+que+se+repete.;Ponho+agentes+de+IA+a+trabalhar+com+regras.;Fa%C3%A7o+o+Windows+andar+s%C3%B3+com+o+teclado." alt="Automatizo o que se repete. Ponho agentes de IA a trabalhar com regras.">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3200&pause=900&color=CBA6F7&center=true&vCenter=true&width=520&lines=Gosto+de+automatizar+tarefa+chata.;Meu+Windows+anda+s%C3%B3+no+teclado." alt="Gosto de automatizar tarefa chata. Meu Windows anda só no teclado.">
 </a>
 
-🇧🇷 Brasileiro · 25 anos · a viver em Praia da Vieira, 🇵🇹 Portugal
+Sou brasileiro, tenho 25 anos e moro em Praia da Vieira, Portugal.
 
 </div>
 
----
+### Sobre mim
 
-### ✦ Quem sou
+Sou desenvolvedor e gosto de automatizar o que se repete, seja num script ou numa planilha. Hoje programo muito
+com agentes de IA, e cada erro que eles cometem vira uma regra nova para não acontecer de novo.
 
-Desenvolvedor que gosta de tirar o trabalho repetido das mãos das pessoas. Passo os dias entre código, folhas de
-cálculo e agentes de IA, e acredito que uma boa regra vale mais do que um bom palpite: o que tem de ser cumprido
-vira teste, hook ou script.
+### Projetos
 
-### ✦ Em que ando agora
+- [Morg-laws](https://github.com/Carlobks/Morg-laws): as regras e skills que uso com o Claude Code e outros agentes. Cada regra saiu de um erro de verdade num sistema em produção.
+- [Morg-Keys](https://github.com/Carlobks/Morg-Keys): deixa o Windows 11 parecido com o Omarchy, com as janelas lado a lado e atalho de teclado para quase tudo.
+- [Morg-totk-recomp-profiles](https://github.com/Carlobks/Morg-totk-recomp-profiles): um lançador para mais de uma pessoa jogar Zelda: Tears of the Kingdom no mesmo PC, cada uma com o seu save.
+- [Morg-Elements](https://github.com/Carlobks/Morg-Elements-): sobre traços de personalidade. Ainda está no começo.
 
-- 📜 **[Morg-laws](https://github.com/Carlobks/Morg-laws):** o livro de regras que dou aos meus agentes de IA, nascido dos erros de um sistema real em produção.
-- ⌨️ **[Morg-Keys](https://github.com/Carlobks/Morg-Keys):** Windows 11 conduzido pelo teclado, ao estilo do Omarchy, com barra em Catppuccin.
-- 🗡️ **[Morg-totk-recomp-profiles](https://github.com/Carlobks/Morg-totk-recomp-profiles):** perfis de save para várias pessoas jogarem Zelda no mesmo PC sem perder progresso.
-- 🧭 **[Morg-Elements](https://github.com/Carlobks/Morg-Elements-):** a descobrir os traços de personalidade.
-
-### ✦ Ferramentas
+### Ferramentas
 
 <table>
   <tr>
@@ -49,18 +46,19 @@ vira teste, hook ou script.
   </tr>
 </table>
 
-### ✦ Fora do teclado
+### Fora do código
 
-🎮 Zelda e jogos que me fazem pensar, e às vezes os meus próprios, em Python + Pygame
-([naves](https://github.com/Carlobks/Clear-Code-Class---Space-Shooter),
+Jogo Zelda e, de vez em quando, faço meus próprios jogos em Python com Pygame, seguindo as aulas do Clear Code:
+[naves](https://github.com/Carlobks/Clear-Code-Class---Space-Shooter),
 [Pong](https://github.com/Carlobks/Clear-Code-Class---Pong),
 [plataforma](https://github.com/Carlobks/Clear-Code-Class---Plataform),
 [Vampire Survivor](https://github.com/Carlobks/Clear-Code-Class---Vampire-Survivor) e
-[Monster Battle](https://github.com/Carlobks/Clear-Code-Class---Monster-Battle)).<br>
-🔬 Pesquisar a fundo antes de decidir, de hábitos e saúde a tecnologia.<br>
-🌊 Viver à beira-mar, na costa de Leiria.
+[Monster Battle](https://github.com/Carlobks/Clear-Code-Class---Monster-Battle).
 
-### ✦ Em números
+Antes de decidir alguma coisa, de saúde a tecnologia, gosto de ir atrás dos estudos. E moro perto do mar, no litoral
+de Leiria.
+
+### Contribuições
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=Carlobks&theme=catppuccin-mocha&hide_border=true&locale=pt_BR" alt="Sequência de contribuições no GitHub">
