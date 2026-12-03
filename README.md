@@ -61,7 +61,7 @@ Livros que recomendo.
 <table>
   <tr>
     <td align="center" valign="top" width="33%">
-      <img src="assets/livros/competente-o-suficiente.png" width="120" alt="Capa de Competente o Suficiente">
+      <img src="assets/livros/competente-o-suficiente.jpg" width="120" alt="Capa de Competente o Suficiente">
       <br><b>Competente o Suficiente</b>
       <br>Fabio Akita
     </td>
