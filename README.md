@@ -1,67 +1,113 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:cba6f7,100:89b4fa&text=Carlos%20Matos&fontColor=1e1e2e&fontSize=48&fontAlignY=36&desc=Desenvolvedor&descAlignY=58&descSize=16" width="100%" alt="Carlos Matos, desenvolvedor">
+<img src="assets/faixa-topo.svg" width="100%" alt="Faixa do perfil: o nome Carlos Matos sobre uma onda azul e lilás.">
 
-<a href="https://github.com/Carlobks">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3200&pause=900&color=CBA6F7&center=true&vCenter=true&width=520&lines=Gosto+de+automatizar+tarefa+chata.;Meu+Windows+anda+s%C3%B3+no+teclado." alt="Gosto de automatizar tarefa chata. Meu Windows anda só no teclado.">
-</a>
+<img src="assets/frases-animadas.svg" width="720" alt="Frases que se alternam: Sonhador que usa IA para tirar ideias do papel. Game designer em construção. Criando a Cidadela, um jogo em que cada hábito cumprido dá XP ao personagem de quem joga. Estudo todo dia como trabalhar com agentes de IA em projetos. Escrevendo um livro sobre o Claude: O meu martelo Claudinho. Em breve no YouTube, falando de IA com bom humor.">
 
-Sou brasileiro, tenho 25 anos e moro em Praia da Vieira, Portugal.
+25 anos · Portugal
 
 </div>
 
-### Sobre mim
+## Sobre mim
 
-Sou desenvolvedor e gosto de automatizar o que se repete, seja num script ou numa planilha. Hoje programo muito
-com agentes de IA, e cada erro que eles cometem vira uma regra nova para não acontecer de novo.
-
-### Projetos
-
-- [Morg-laws](https://github.com/Carlobks/Morg-laws): as regras e skills que uso com o Claude Code e outros agentes. Cada regra saiu de um erro de verdade num sistema em produção.
-- [Morg-Keys](https://github.com/Carlobks/Morg-Keys): deixa o Windows 11 parecido com o Omarchy, com as janelas lado a lado e atalho de teclado para quase tudo.
-- [Morg-totk-recomp-profiles](https://github.com/Carlobks/Morg-totk-recomp-profiles): um lançador para mais de uma pessoa jogar Zelda: Tears of the Kingdom no mesmo PC, cada uma com o seu save.
-- [Morg-Elements](https://github.com/Carlobks/Morg-Elements-): sobre traços de personalidade. Ainda está no começo.
-
-### Ferramentas
-
-<table>
-  <tr>
-    <td><b>Código</b></td>
-    <td><img src="https://skillicons.dev/icons?i=py,cs,js,php,html,css,powershell&theme=dark" alt="Python, C#, JavaScript, PHP, HTML, CSS, PowerShell"></td>
-  </tr>
-  <tr>
-    <td><b>Dados</b></td>
-    <td>
-      <img alt="SQL" src="https://custom-icon-badges.demolab.com/badge/SQL-313244?style=for-the-badge&logo=database&logoColor=89b4fa">
-      <img alt="Excel" src="https://custom-icon-badges.demolab.com/badge/Excel-313244?style=for-the-badge&logo=microsoft-excel&logoColor=a6e3a1">
-      <img alt="Power BI" src="https://custom-icon-badges.demolab.com/badge/Power%20BI-313244?style=for-the-badge&logo=power-bi&logoColor=f9e2af">
-    </td>
-  </tr>
-  <tr>
-    <td><b>Dia a dia</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=git,github,vscode,windows&theme=dark" alt="Git, GitHub, VS Code, Windows">
-      <img alt="Claude" height="48" src="https://img.shields.io/badge/Claude-313244?style=for-the-badge&logo=claude&logoColor=fab387">
-    </td>
-  </tr>
-</table>
-
-### Fora do código
-
-Jogo Zelda e, de vez em quando, faço meus próprios jogos em Python com Pygame, seguindo as aulas do Clear Code:
+Sou brasileiro e moro em Portugal. Me vejo mais como sonhador e game designer do que como desenvolvedor, e uso a IA para tirar as ideias do papel. Estou criando a Cidadela, um jogo em que cada hábito cumprido dá XP ao personagem, e escrevendo um livro sobre o Claude. Também fiz jogos em Pygame seguindo as aulas do Clear Code:
 [naves](https://github.com/Carlobks/Clear-Code-Class---Space-Shooter),
 [Pong](https://github.com/Carlobks/Clear-Code-Class---Pong),
 [plataforma](https://github.com/Carlobks/Clear-Code-Class---Plataform),
 [Vampire Survivor](https://github.com/Carlobks/Clear-Code-Class---Vampire-Survivor) e
 [Monster Battle](https://github.com/Carlobks/Clear-Code-Class---Monster-Battle).
+Estudo todo dia como trabalhar com agentes de IA em projetos, e é daí que vai sair um canal no YouTube.
 
-Antes de decidir alguma coisa, de saúde a tecnologia, gosto de ir atrás dos estudos. E moro perto do mar, no litoral
-de Leiria.
+## O que ando criando
 
-### Contribuições
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/arte-cidadela.svg" width="100%" alt="Um castelo iluminado sob a lua, com o selo &quot;privado&quot;.">
+      <br><b>Cidadela</b>
+      <br>Gamificação de hábitos. Cada hábito cumprido dá XP ao personagem, num ambiente virtual feito para ajudar quem joga.
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/arte-martelo-claudinho.svg" width="100%" alt="Um martelo sobre um livro azul, com o selo &quot;em escrita&quot;.">
+      <br><b>O meu martelo Claudinho</b>
+      <br>Um livro sobre como usar o Claude, ainda em escrita.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Carlobks/Morg-laws"><img src="assets/arte-morg-laws.svg" width="100%" alt="Um livro de regras aberto, com itens marcados."></a>
+      <br><b><a href="https://github.com/Carlobks/Morg-laws">Morg-laws</a></b>
+      <br>Regras e skills para trabalhar com agentes de IA no código. Cada regra saiu de um erro real num sistema em produção.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Carlobks/Morg-Keys"><img src="assets/arte-morg-keys.svg" width="100%" alt="Um teclado com algumas teclas em destaque e janelas lado a lado acima."></a>
+      <br><b><a href="https://github.com/Carlobks/Morg-Keys">Morg-Keys</a></b>
+      <br>Windows 11 conduzido pelo teclado, ao estilo do Omarchy.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Carlobks/Morg-totk-recomp-profiles"><img src="assets/arte-totk-perfis.svg" width="100%" alt="Um baú de tesouro aberto em luz dourada."></a>
+      <br><b><a href="https://github.com/Carlobks/Morg-totk-recomp-profiles">Morg-totk-recomp-profiles</a></b>
+      <br>Um lançador para várias pessoas jogarem Zelda: Tears of the Kingdom no mesmo PC, cada uma com o seu save.
+    </td>
+    <td width="50%"></td>
+  </tr>
+</table>
+
+Fora do GitHub, fiz um ERP para a empresa onde trabalhava e uns apps para mim e para a minha namorada.
+
+## Estante
+
+- Lendo agora: *The Art of Game Design*, de Jesse Schell.
+- A seguir: *Mastermind: How to Think Like Sherlock Holmes*, de Maria Konnikova; *The Mythical Man-Month*, de Fred Brooks; *A Relational Theory of World Politics*, de Yaqing Qin; [Grandes modelos de linguagem, explicados com o mínimo de matemática e jargão](https://seantrott.substack.com/p/large-language-models-explained), de Timothy B. Lee e Sean Trott (em inglês); e *What Is ChatGPT Doing… and Why Does It Work?*, de Stephen Wolfram.
+- Recomendo: *Competente o Suficiente*, de Fabio Akita; *Creating Character Arcs*, de K. M. Weiland; *Psicologia Financeira*, de Morgan Housel; *To Sell Is Human*, de Daniel Pink; *Sapiens*, de Yuval Noah Harari; *O Senhor dos Anéis*, de J. R. R. Tolkien.
+
+## Ferramentas
+
+<table>
+  <tr>
+    <td><b>Código</b></td>
+    <td>
+      <img src="assets/icones/python.svg" width="48" alt="Python">
+      <img src="assets/icones/csharp.svg" width="48" alt="C#">
+      <img src="assets/icones/javascript.svg" width="48" alt="JavaScript">
+      <img src="assets/icones/php.svg" width="48" alt="PHP">
+      <img src="assets/icones/html.svg" width="48" alt="HTML">
+      <img src="assets/icones/css.svg" width="48" alt="CSS">
+      <img src="assets/icones/powershell.svg" width="48" alt="PowerShell">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Dados</b></td>
+    <td>
+      <img src="assets/icones/sql.svg" width="48" alt="SQL">
+      <img src="assets/icones/excel.svg" width="48" alt="Excel">
+      <img src="assets/icones/power-bi.svg" width="48" alt="Power BI">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Dia a dia</b></td>
+    <td>
+      <img src="assets/icones/git.svg" width="48" alt="Git">
+      <img src="assets/icones/github.svg" width="48" alt="GitHub">
+      <img src="assets/icones/vscode.svg" width="48" alt="VS Code">
+      <img src="assets/icones/windows.svg" width="48" alt="Windows">
+      <img src="assets/icones/claude.svg" width="48" alt="Claude">
+    </td>
+  </tr>
+</table>
+
+## Em breve no YouTube
+
+<!-- YOUTUBE:START -->
+Vou falar de IA e de Claude com bom humor. Quando o canal estiver no ar, os vídeos mais recentes aparecem aqui.
+<!-- YOUTUBE:END -->
+
+## Contribuições
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=Carlobks&theme=catppuccin-mocha&hide_border=true&locale=pt_BR" alt="Sequência de contribuições no GitHub">
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:89b4fa,100:cba6f7" width="100%" alt="">
+<img src="assets/rodape-onda.svg" width="100%" alt="Faixa decorativa de ondas, sem texto.">
